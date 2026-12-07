@@ -1,0 +1,60 @@
+{
+  "cohorts": [
+    {
+      "candidate": "original_cal",
+      "issue_lower_inclusive": "2026-08-18 00:00:00",
+      "issue_upper_exclusive": "2026-08-25 00:00:00",
+      "as_of": "2026-09-01 00:00:00",
+      "cohort_rows": 712717,
+      "known_rows": 596005,
+      "unavailable_rows": 116712,
+      "unavailable_fraction": 0.16375644189769573,
+      "selection_bias_remaining": true,
+      "window": "rolling_1",
+      "training_key_overlap": 0,
+      "eligible_rows": 596005
+    },
+    {
+      "candidate": "mature_cal",
+      "issue_lower_inclusive": "2026-08-04 00:00:00.000000001",
+      "issue_upper_exclusive": "2026-08-11 00:00:00.000000001",
+      "as_of": "2026-09-01 00:00:00",
+      "cohort_rows": 821672,
+      "known_rows": 819383,
+      "unavailable_rows": 2289,
+      "unavailable_fraction": 0.0027857831348762035,
+      "selection_bias_remaining": true,
+      "window": "rolling_1",
+      "training_key_overlap": 0,
+      "eligible_rows": 819383
+    },
+    {
+      "candidate": "original_cal",
+      "issue_lower_inclusive": "2026-08-25 00:00:00",
+      "issue_upper_exclusive": "2026-09-01 00:00:00",
+      "as_of": "2026-09-08 00:00:00",
+      "cohort_rows": 626856,
+      "known_rows": 552367,
+      "unavailable_rows": 74489,
+      "unavailable_fraction": 0.11882952384598695,
+      "selection_bias_remaining": true,
+      "window": "rolling_2",
+      "training_key_overlap": 0,
+      "eligible_rows": 552367
+    },
+    {
+      "candidate": "mature_cal",
+      "issue_lower_inclusive": "2026-08-11 00:00:00.000000001",
+      "issue_upper_exclusive": "2026-08-18 00:00:00.000000001",
+      "as_of": "2026-09-08 00:00:00",
+      "cohort_rows": 763494,
+      "known_rows": 761610,
+      "unavailable_rows": 1884,
+      "unavailable_fraction": 0.0024676028888242735,
+      "selection_bias_remaining": true,
+      "window": "rolling_2",
+      "training_key_overlap": 0,
+      "eligible_rows": 761610
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Complete P0 runtime dependency set verified locally on Python 3.12.16.
+# No model-training dependencies are required in P0.
+numpy==2.3.5
+pandas==3.0.1
+python-dateutil==4.0.0
+tzdata==2026.6; sys_platform == "win32"

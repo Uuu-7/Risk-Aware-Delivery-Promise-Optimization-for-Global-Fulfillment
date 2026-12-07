@@ -1,0 +1,29 @@
+{
+  "trained_rows": 1000000,
+  "eligible_rows": 2504853,
+  "issue_min": "2026-08-01 00:31:33",
+  "issue_max": "2026-08-23 23:59:59",
+  "sign_max": "2026-09-06 23:59:22",
+  "provider_counts": {
+    "LSP_0006": 483070,
+    "LSP_0002": 192184,
+    "LSP_0007": 176939,
+    "LSP_0003": 95187,
+    "LSP_0004": 29663,
+    "LSP_0008": 8994,
+    "LSP_0005": 8355,
+    "LSP_0001": 5608
+  },
+  "role_counts_rechecked": {
+    "fit_eligible": 2504853,
+    "fit_unavailable": 7542,
+    "calibration": 685170,
+    "calibration_unavailable": 1730,
+    "unused": 2067779,
+    "source_rows": 5267074
+  },
+  "training_keys_sha256": "9b4d387de9eefba1ab9ad19bfda401193898ed304dc77420b77aa48b840e971a",
+  "calibration_rows_used_for_base_fit": 0,
+  "training_target": "total_hours",
+  "sample_weights": "none"
+}

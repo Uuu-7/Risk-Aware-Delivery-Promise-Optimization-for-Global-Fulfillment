@@ -1,0 +1,67 @@
+:root { --ink:#111; --muted:#777; --line:#e7e7e7; --accent:#426b5f; --accent-soft:#eff5f1; --gold:#8b682d; --gold-soft:#faf4e9; --page-gutter:clamp(20px, 3vw, 64px); }
+html, body, [class*="css"], .stApp { font-family: "Arial", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.stApp { background:#fff; color:#111; }
+[data-testid="stHeader"] { background:transparent; height:0; }
+[data-testid="stToolbar"] { display:none; }
+.block-container { width:100%; max-width:none; box-sizing:border-box; padding:0 var(--page-gutter) 2rem; }
+.brandbar { display:flex; align-items:center; gap:30px; background:#080808; color:#fff; min-height:92px; padding:24px var(--page-gutter); margin:-1rem calc(-1 * var(--page-gutter)) 0; }
+.shein-logo { width:160px; height:auto; filter:brightness(0) invert(1); }
+.brandbar-title { border-left:1px solid #444; padding-left:26px; font-size:12px; font-weight:600; letter-spacing:2px; line-height:1.9; }
+.brandbar-title span { margin:0 9px; color:#777; }
+.brandbar-title div { color:#b0b0b0; font-size:11px; letter-spacing:1px; font-weight:400; }
+.demo-tag { margin-left:auto; font-size:12px; text-align:right; color:#e4e4e4; }
+.demo-tag span { display:block; font-size:9px; letter-spacing:1.4px; color:#888; margin-top:5px; }
+.st-key-page div[role="radiogroup"] { gap:3rem; border-bottom:1px solid #e8e8e8; width:100%; }
+.st-key-page label { margin:0!important; padding:15px 3px!important; border-bottom:2px solid transparent; }
+.st-key-page label:has(input:checked) { border-bottom-color:var(--accent); }
+.st-key-page label:has(input:checked) p { font-weight:700; color:#111; }
+.st-key-page label:focus-within { outline:1px solid #777; outline-offset:2px; }
+.st-key-page label > div > div:first-child { display:none; }
+.st-key-page label p { font-size:13px; color:#777; }
+.st-key-page { margin-bottom:18px; }
+.eyebrow { color:#71867c; font-size:10px; letter-spacing:2px; font-weight:500; margin-bottom:13px; }
+.hero { border-bottom:1px solid #e9e9e9; padding:12px 0 25px; margin-bottom:20px; }
+.hero h1 { font-size:clamp(26px,2.7vw,38px); font-weight:700; letter-spacing:.4px; line-height:1.35; margin:0 0 14px; color:#111; }
+.hero p { color:#777; font-size:13px; line-height:1.8; margin:0; }
+.chip { display:inline-block; background:var(--accent-soft); color:var(--accent); padding:6px 11px; border-radius:0; font-size:11px; font-weight:500; }
+.chip.amber { color:var(--gold); background:var(--gold-soft); }
+.section-head { font-size:16px; font-weight:700; color:#111; margin:12px 0 6px; }
+.section-sub { font-size:12px; color:#888; margin-bottom:18px; }
+[data-testid="stMetric"] { background:#fff; border:1px solid #e5e5e5; border-top:2px solid #d4e2d9; padding:24px; border-radius:1px; min-height:128px; }
+[data-testid="stMetricLabel"] { color:#777; font-size:12px; }
+[data-testid="stMetricValue"] { font-size:34px; color:#111; font-weight:650; }
+.st-key-score_panel, .st-key-workflow_panel { background:#fff; border-radius:0; }
+.stButton > button, .stDownloadButton > button { border-radius:0; font-size:12px; min-height:40px; font-weight:500; border-color:#ccc; }
+.stButton > button[kind="primary"], .stDownloadButton > button[kind="primary"] { background:#111; border-color:#111; color:white; }
+.stButton > button[kind="primary"]:hover, .stDownloadButton > button[kind="primary"]:hover { background:#35584d; border-color:#35584d; }
+.stButton > button:not([kind="primary"]):hover, .stDownloadButton > button:not([kind="primary"]):hover { border-color:var(--accent); color:var(--accent); }
+[data-testid="stTextInput"] input { border-radius:0; }
+[data-testid="stFileUploader"] section { border-radius:0; background:#fafafa; }
+.result-banner { background:#f3f7f4; border-top:2px solid var(--accent); border-bottom:1px solid #dce7df; padding:30px; margin:18px 0 22px; color:#111; }
+.result-banner .kicker { font-size:12px; color:#777; margin-bottom:13px; }
+.result-banner .number { font-size:48px; letter-spacing:-1px; font-weight:700; line-height:1.2; }
+.result-banner .number span { font-size:15px; font-weight:400; margin-left:12px; color:#666; }
+.result-banner .deadline { margin-top:17px; color:var(--accent); font-size:13px; }
+.note { font-size:12px; color:#888; line-height:1.8; border-left:2px solid #ccc; padding-left:12px; margin:16px 0; }
+.step { display:flex; gap:15px; align-items:center; border-bottom:1px solid #eee; padding:19px 0; }
+.step-index { color:var(--accent); font-size:11px; width:25px; flex-shrink:0; }
+.step strong { font-size:13px; color:#333; }
+.step small { font-size:11px; color:#999; display:block; margin-top:5px; }
+.footer { margin-top:30px; border-top:1px solid #e7e7e7; padding-top:20px; font-size:10px; letter-spacing:.5px; color:#999; }
+@media(max-width:850px) {
+ :root { --page-gutter:1.2rem; }
+ .block-container { padding-bottom:1.5rem; }
+ .brandbar { padding-top:22px; padding-bottom:22px; min-height:80px; gap:18px; }
+ .shein-logo { width:115px; }
+ .brandbar-title { padding-left:16px; font-size:10px; letter-spacing:1px; }
+ .brandbar-title div { font-size:9px; }
+ .demo-tag { font-size:10px; }
+ .demo-tag span { display:none; }
+ .st-key-page div[role="radiogroup"] { gap:1.1rem; }
+ .st-key-page label { padding:14px 0!important; }
+ .st-key-page label p { font-size:12px; }
+ .hero h1 { font-size:27px; }
+ [data-testid="stMetric"] { padding:16px; min-height:110px; }
+ [data-testid="stMetricValue"] { font-size:28px; }
+}
+@media(max-width:420px) { .demo-tag { display:none; } .st-key-page div[role="radiogroup"] { gap:1rem; } }

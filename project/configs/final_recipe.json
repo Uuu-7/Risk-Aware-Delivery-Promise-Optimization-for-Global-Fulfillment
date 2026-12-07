@@ -1,0 +1,131 @@
+{
+  "raw_inputs": {
+    "train": {
+      "path": "data/train_202608_0920.csv",
+      "bytes": 3275142639,
+      "sha256": "cc0f25569dd728de613753a85489d463cbce0f607fc9eb0bf76184ca991587b1",
+      "rows": 5267074
+    },
+    "test": {
+      "path": "data/test_202609.csv",
+      "bytes": 173255834,
+      "sha256": "f2280f016543dbbd61b42c9752b197d2115989fba0d413e5f914f564a2b8aed4",
+      "rows": 911415
+    }
+  },
+  "model": {
+    "raw_columns": [
+      "shpp_prvn_nm",
+      "shpp_city_nm",
+      "stk_cate_tp_nm",
+      "shpp_chnl",
+      "lgs_company_nm",
+      "combine_flag",
+      "combine_type",
+      "start_airport_cd",
+      "end_airport_cd",
+      "mode_category",
+      "business_tp",
+      "operation_type",
+      "route_cat",
+      "sale_area",
+      "send_country_nm",
+      "weight",
+      "pkg_goods_cnt",
+      "pay_time",
+      "issue_time"
+    ],
+    "derived_columns": [
+      "shpp_prvn_nm",
+      "shpp_city_nm",
+      "stk_cate_tp_nm",
+      "shpp_chnl",
+      "lgs_company_nm",
+      "combine_flag",
+      "combine_type",
+      "start_airport_cd",
+      "end_airport_cd",
+      "mode_category",
+      "business_tp",
+      "operation_type",
+      "route_cat",
+      "sale_area",
+      "send_country_nm",
+      "weight_invalid",
+      "weight_above_fit_cap",
+      "weight_capped",
+      "weight_log1p",
+      "pkg_goods_cnt_invalid",
+      "pkg_goods_cnt_above_fit_cap",
+      "pkg_goods_cnt_capped",
+      "pkg_goods_cnt_log1p",
+      "weight_per_item",
+      "pay_time_invalid",
+      "pay_time_hour",
+      "pay_time_weekday",
+      "issue_time_invalid",
+      "issue_time_hour",
+      "issue_time_weekday",
+      "elapsed_invalid",
+      "elapsed_hours",
+      "elapsed_log1p"
+    ],
+    "target": "total_hours",
+    "quantiles": [
+      0.5,
+      0.9,
+      0.97
+    ],
+    "sample_weights": "none",
+    "include_day_indices": false,
+    "preprocessing_scope": "sampled fit only",
+    "sample_rule": "numpy default_rng(seed), uniform without replacement, sorted source-row order"
+  },
+  "calibrator": {
+    "name": "mature_cal",
+    "mode": "provider",
+    "shrinkage": 1000,
+    "min_count": 100,
+    "lower": 0.0,
+    "upper": 48.0,
+    "margin": 6.0,
+    "min_age_days": 21
+  },
+  "calibration_window": {
+    "name": "o5_final",
+    "purpose": "development",
+    "fit_cut": "2026-09-07 00:00:00",
+    "calibration_end": "2026-09-14 00:00:00",
+    "validation_start": "2026-09-21 00:00:00",
+    "validation_end": "2026-09-28 00:00:00"
+  },
+  "config": {
+    "protocol": {
+      "name": "o5_final_m14_mature21_v1",
+      "as_of": "2026-09-21 00:00:00",
+      "base_fit_cut": "2026-09-07 00:00:00",
+      "training_maturity_days": 14,
+      "calibration_min_age_days": 21,
+      "apply_calibration": true,
+      "policy": "Q90_Q97"
+    },
+    "training": {
+      "max_train_rows": 1000000,
+      "seed": 42,
+      "num_boost_round": 200,
+      "num_threads": 8,
+      "num_leaves": 31,
+      "min_data_in_leaf": 100,
+      "learning_rate": 0.05,
+      "max_bin": 127
+    },
+    "features": {
+      "cap_quantile": 0.999
+    },
+    "data": {
+      "o5_summary": "reports/runs/o5_maturity_v1_recovered/summary.json",
+      "p5_executor_lock": "artifacts/locks/p5_final_executor_v2.json",
+      "chunk_size": 100000
+    }
+  }
+}

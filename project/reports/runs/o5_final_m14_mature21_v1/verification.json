@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "executor_sha256": "311c86ccb640b8dd157b42caf89d150ccc50155fc8321d63fae36d3f2ade8102",
+  "prediction_contract": {
+    "rows": 911415,
+    "unique_keys": 911415,
+    "min_hours": 88.43058021731696,
+    "max_hours": 737.8130409868941,
+    "mean_hours": 244.63542285883779
+  },
+  "calibration_applied": true,
+  "full_calibration_model_replay_rows": 685170,
+  "full_test_model_and_calibrator_replay_rows": 911415,
+  "calibration_input_probe_rows": 2000,
+  "test_input_probe_rows": 2000,
+  "official_test_A": null,
+  "submission_published": true,
+  "submission_sha256": "fd3e5d957b4db8a9db44f1278556feca1c3fdd4cffbfe001214f20fb7e404a70",
+  "scope": "Sealed inputs, roles and code; all source roles and calibration labels/base predictions, saved offsets, all test predictions and diagnostics replayed exactly; no test truth or new blind acceptance"
+}

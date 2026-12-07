@@ -1,0 +1,27 @@
+{
+  "raw_crossing_rows": 7957,
+  "rows": 911415,
+  "raw_values_below_elapsed": 0,
+  "unknown_category_counts": {
+    "shpp_prvn_nm": 1,
+    "shpp_city_nm": 2283,
+    "stk_cate_tp_nm": 0,
+    "shpp_chnl": 27801,
+    "lgs_company_nm": 0,
+    "combine_flag": 0,
+    "combine_type": 0,
+    "start_airport_cd": 0,
+    "end_airport_cd": 0,
+    "mode_category": 0,
+    "business_tp": 0,
+    "operation_type": 0,
+    "route_cat": 0,
+    "sale_area": 0,
+    "send_country_nm": 0
+  },
+  "calibration": {
+    "global_fallback_rows": 0,
+    "floor_clipped_rows": 0,
+    "mean_applied_offset": 6.761079961404075
+  }
+}

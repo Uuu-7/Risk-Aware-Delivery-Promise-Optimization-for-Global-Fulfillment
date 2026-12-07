@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "browser": "Microsoft Edge / headless Chromium",
+  "checks": [
+    "SHEIN branding, restrained accent palette and development chart rendered",
+    "Parcel not-found state and accepted example query",
+    "Invalid CSV cannot start inference",
+    "Real uploaded CSV inference and downloaded predictions are bit-exact",
+    "Provider histogram and separate development-risk window filters",
+    "390px mobile header/navigation without horizontal overflow"
+  ],
+  "page_errors": [],
+  "screenshots": [
+    "reports\\ui\\batch.png",
+    "reports\\ui\\development.png",
+    "reports\\ui\\mobile.png",
+    "reports\\ui\\overview.png",
+    "reports\\ui\\parcel.png",
+    "reports\\ui\\provider.png",
+    "reports\\ui\\width_1366.png",
+    "reports\\ui\\width_1920.png",
+    "reports\\ui\\width_2560.png",
+    "reports\\ui\\width_390.png"
+  ],
+  "external_deployment_performed": false
+}

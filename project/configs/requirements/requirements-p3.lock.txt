@@ -1,0 +1,4 @@
+-r requirements.lock.txt
+lightgbm==4.7.0
+narwhals==2.30.0
+scipy==1.18.1

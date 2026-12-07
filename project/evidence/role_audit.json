@@ -1,0 +1,83 @@
+{
+  "state": "complete",
+  "purpose": "O5 final role audit only",
+  "protocol_sha256": "f3426651d2c2fa13a7363db2830e470f11aa4ae2e00bc9106d2e0707a5c94cfc",
+  "counts": {
+    "fit_eligible": 2504853,
+    "fit_unavailable": 7542,
+    "calibration": 685170,
+    "calibration_unavailable": 1730,
+    "unused": 2067779,
+    "source_rows": 5267074
+  },
+  "sample_rows": 1000000,
+  "provider_counts": {
+    "fit_eligible": {
+      "LSP_0006": 1211219,
+      "LSP_0002": 481428,
+      "LSP_0007": 442517,
+      "LSP_0003": 237775,
+      "LSP_0004": 74041,
+      "LSP_0008": 22843,
+      "LSP_0005": 21079,
+      "LSP_0001": 13951
+    },
+    "fit_unavailable": {
+      "LSP_0002": 3205,
+      "LSP_0003": 860,
+      "LSP_0004": 1878,
+      "LSP_0007": 935,
+      "LSP_0006": 579,
+      "LSP_0005": 32,
+      "LSP_0008": 34,
+      "LSP_0001": 19
+    },
+    "calibration": {
+      "LSP_0006": 334835,
+      "LSP_0002": 131696,
+      "LSP_0007": 119416,
+      "LSP_0005": 6202,
+      "LSP_0003": 60230,
+      "LSP_0001": 4779,
+      "LSP_0004": 21351,
+      "LSP_0008": 6661
+    },
+    "calibration_unavailable": {
+      "LSP_0002": 850,
+      "LSP_0003": 153,
+      "LSP_0006": 207,
+      "LSP_0004": 410,
+      "LSP_0007": 100,
+      "LSP_0008": 5,
+      "LSP_0005": 4,
+      "LSP_0001": 1
+    },
+    "unused": {
+      "LSP_0004": 62904,
+      "LSP_0002": 389249,
+      "LSP_0007": 353391,
+      "LSP_0006": 1040721,
+      "LSP_0001": 17647,
+      "LSP_0003": 179840,
+      "LSP_0005": 14791,
+      "LSP_0008": 9236
+    }
+  },
+  "calibration_unavailable_fraction": 0.002518561653806959,
+  "role_files_sha256": {
+    "fit_eligible.csv": "399f3921d183986cde652070d1544581a5290c13ba6576f045f45a329e83acb6",
+    "fit_sample.csv": "9b4d387de9eefba1ab9ad19bfda401193898ed304dc77420b77aa48b840e971a",
+    "calibration_cohort.csv": "a575543483377e2734769d8d5e00b32acab7fa0c584f13f19747c12c34f52bde",
+    "calibration.csv": "133d03cd1b03dd0212c5f649c8352b3f65c806b206f53755b6236a9451a35ef5",
+    "calibration_availability.csv": "282d12be3c4bd2d47f7aafc5f5e7f5413ef24528c5b47ea2124997800bb0469d"
+  },
+  "all_fit_calibration_cohort_key_overlap": 0,
+  "all_roles_checked_before_sampling": true,
+  "raw_inputs_unchanged_during_audit": true,
+  "calibration_enabled_in_future_executor": true,
+  "training_started": false,
+  "calibration_fitted": false,
+  "test_predictions_generated": false,
+  "independent_acceptance_performed": false,
+  "elapsed_seconds": 51.60899999999674
+}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "f4-eta"
+version = "0.1.0"
+description = "F4 cross-border parcel promise prediction"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.3.5", "pandas==3.0.1"]
+
+[project.optional-dependencies]
+train = ["lightgbm==4.7.0", "narwhals==2.30.0", "scipy==1.18.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,49 @@
+{
+  "rows": 685170,
+  "issue_min": "2026-08-24 00:00:04",
+  "issue_max": "2026-08-30 23:59:57",
+  "sign_max": "2026-09-20 23:53:33",
+  "spec": {
+    "name": "mature_cal",
+    "mode": "provider",
+    "shrinkage": 1000,
+    "min_count": 100,
+    "lower": 0.0,
+    "upper": 48.0,
+    "margin": 6.0,
+    "min_age_days": 21
+  },
+  "audit": {
+    "available_rows": 685170,
+    "eligible_rows": 685170,
+    "as_of": "2026-09-21 00:00:00",
+    "sign_max": "2026-09-20 23:53:33",
+    "empty_age_cohort_identity_fallback": false,
+    "available_labels_only": true,
+    "selection_bias_remaining": true
+  },
+  "model_inference": {
+    "raw_crossing_rows": 4202,
+    "rows": 685170,
+    "raw_values_below_elapsed": 89,
+    "unknown_category_counts": {
+      "shpp_prvn_nm": 2,
+      "shpp_city_nm": 1782,
+      "stk_cate_tp_nm": 0,
+      "shpp_chnl": 669,
+      "lgs_company_nm": 0,
+      "combine_flag": 0,
+      "combine_type": 0,
+      "start_airport_cd": 0,
+      "end_airport_cd": 0,
+      "mode_category": 0,
+      "business_tp": 0,
+      "operation_type": 0,
+      "route_cat": 0,
+      "sale_area": 0,
+      "send_country_nm": 0
+    }
+  },
+  "final_calibration_scores_used_for_selection": false,
+  "independent_acceptance_performed": false
+}

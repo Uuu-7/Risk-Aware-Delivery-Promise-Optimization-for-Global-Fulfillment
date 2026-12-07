@@ -1,0 +1,9 @@
+{
+  "state": "complete",
+  "verification_passed": true,
+  "training_started": true,
+  "calibration_fitted": true,
+  "test_predictions_generated": true,
+  "calibration_applied": true,
+  "submission": "submissions\\o5_final_m14_mature21_v1.csv"
+}

@@ -1,0 +1,3 @@
+# Frozen execution references are byte fingerprints. Preserve original bytes
+# instead of applying platform-dependent LF/CRLF conversion on checkout.
+* -text

@@ -1,0 +1,25 @@
+{
+  "format_version": 1,
+  "training": {
+    "max_train_rows": 1000000,
+    "seed": 42,
+    "num_boost_round": 200,
+    "num_threads": 8,
+    "num_leaves": 31,
+    "min_data_in_leaf": 100,
+    "learning_rate": 0.05,
+    "max_bin": 127
+  },
+  "feature_params": {
+    "cap_quantile": 0.999
+  },
+  "fit_rows": 1000000,
+  "files": {
+    "encoder.json": "43ae87fc4ff6f92bcd446e0bdd34b269061c8f17571b7c47059198fb9bbcc3d0",
+    "q50.txt": "e027d0f12ffd61ca321fa1ac75e834f15319d3ad17b68e3335814372fb656b2f",
+    "q90.txt": "e884da2c6831765f75a8c8f0e5aff748b7461709cb5056b37b3f637dc0add6f2",
+    "q97.txt": "a72b6b48f442e3213200e971a704b7670a987e972ce29e2da113189316c54d6d"
+  },
+  "lightgbm_version": "4.7.0",
+  "ablation_include_day_index": false
+}

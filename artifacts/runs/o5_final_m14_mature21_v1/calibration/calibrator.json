@@ -1,0 +1,73 @@
+{
+  "format_version": 1,
+  "spec": {
+    "name": "mature_cal",
+    "mode": "provider",
+    "shrinkage": 1000,
+    "min_count": 100,
+    "lower": 0.0,
+    "upper": 48.0,
+    "margin": 6.0,
+    "min_age_days": 21
+  },
+  "global_target": -1.9749733474932325,
+  "providers": {
+    "LSP_0001": {
+      "count": 4779,
+      "target_hours": 19.202276575791988,
+      "weight": 0.8269596816058141,
+      "offset_hours": 21.537758506353466
+    },
+    "LSP_0002": {
+      "count": 131696,
+      "target_hours": 6.330718299315891,
+      "weight": 0.9924639778139507,
+      "offset_hours": 12.268126422795053
+    },
+    "LSP_0003": {
+      "count": 60230,
+      "target_hours": -20.670972956182137,
+      "weight": 0.9836681365343786,
+      "offset_hours": 0.0
+    },
+    "LSP_0004": {
+      "count": 21351,
+      "target_hours": 19.853861279404445,
+      "weight": 0.9552592725157711,
+      "offset_hours": 24.877223338064116
+    },
+    "LSP_0005": {
+      "count": 6202,
+      "target_hours": -1.6605397056085847,
+      "weight": 0.8611496806442654,
+      "offset_hours": 4.295801082799545
+    },
+    "LSP_0006": {
+      "count": 334835,
+      "target_hours": 0.6742302522050921,
+      "weight": 0.9970223472836363,
+      "offset_hours": 6.66634184391025
+    },
+    "LSP_0007": {
+      "count": 119416,
+      "target_hours": -18.569554038510258,
+      "weight": 0.9916954557533882,
+      "offset_hours": 0.0
+    },
+    "LSP_0008": {
+      "count": 6661,
+      "target_hours": 8.276979011036476,
+      "weight": 0.8694687377626942,
+      "offset_hours": 12.93877872928087
+    }
+  },
+  "audit": {
+    "available_rows": 685170,
+    "eligible_rows": 685170,
+    "as_of": "2026-09-21 00:00:00",
+    "sign_max": "2026-09-20 23:53:33",
+    "empty_age_cohort_identity_fallback": false,
+    "available_labels_only": true,
+    "selection_bias_remaining": true
+  }
+}

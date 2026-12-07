@@ -1,0 +1,86 @@
+{
+  "format_version": 1,
+  "compression": "gzip",
+  "part_limit_bytes": 47185920,
+  "files": [
+    {
+      "name": "train_202608_0920.csv",
+      "bytes": 3275142639,
+      "sha256": "cc0f25569dd728de613753a85489d463cbce0f607fc9eb0bf76184ca991587b1",
+      "parts": [
+        {
+          "name": "train_202608_0920.csv.gz.part001",
+          "bytes": 47185920,
+          "sha256": "134289ea85a3e31851d7a6055c754b7444d4eefbc36dd46bfd98f252051ba050"
+        },
+        {
+          "name": "train_202608_0920.csv.gz.part002",
+          "bytes": 47185920,
+          "sha256": "f1e093eab0c182e522839151d41081bc589ff88f4b2f590f07149ca97c4ef985"
+        },
+        {
+          "name": "train_202608_0920.csv.gz.part003",
+          "bytes": 47185920,
+          "sha256": "6b292a343745805230d4ef1a4566975237b8d34ca5d198b1f69290a88b7c8c9f"
+        },
+        {
+          "name": "train_202608_0920.csv.gz.part004",
+          "bytes": 47185920,
+          "sha256": "876c1fab3975272911951a0a5ad510bd4128d7c9d1228956ee3605627fc4dd72"
+        },
+        {
+          "name": "train_202608_0920.csv.gz.part005",
+          "bytes": 47185920,
+          "sha256": "078ca33d411a477331475d9c00924c437354b9cbe567365404ac8737051ed4d1"
+        },
+        {
+          "name": "train_202608_0920.csv.gz.part006",
+          "bytes": 47185920,
+          "sha256": "3e081c9478a68843e0df6ccde22809f36e6165f0c1d0e2cd6d02213fb01d660e"
+        },
+        {
+          "name": "train_202608_0920.csv.gz.part007",
+          "bytes": 47185920,
+          "sha256": "3ecdd7413f36e1fdbd799fd264695a0176680346ab2f4b9e4e3ded5fae43bb4a"
+        },
+        {
+          "name": "train_202608_0920.csv.gz.part008",
+          "bytes": 47185920,
+          "sha256": "296012a31a290715c98af7a7cb1cee2d7f39bd909f127794beec38b02b0ec52f"
+        },
+        {
+          "name": "train_202608_0920.csv.gz.part009",
+          "bytes": 47185920,
+          "sha256": "f77efd1085ac2ac220e6ec126bb7cf397af867bc82e4b8ba3fc634639ed94195"
+        },
+        {
+          "name": "train_202608_0920.csv.gz.part010",
+          "bytes": 47185920,
+          "sha256": "edd79351f06d41767fb43bc4dac54062b1558229f786176ddabf62352989d0b2"
+        },
+        {
+          "name": "train_202608_0920.csv.gz.part011",
+          "bytes": 47185920,
+          "sha256": "f2efeefd2be9e2fc81886d2c14565c96f2616cbaa20fcff2997c92f1272def2f"
+        },
+        {
+          "name": "train_202608_0920.csv.gz.part012",
+          "bytes": 42608368,
+          "sha256": "cbb69b4f3f44c395a695f50f841cf8fbbea221535304e4760f1f86b647b5d212"
+        }
+      ]
+    },
+    {
+      "name": "test_202609.csv",
+      "bytes": 173255834,
+      "sha256": "f2280f016543dbbd61b42c9752b197d2115989fba0d413e5f914f564a2b8aed4",
+      "parts": [
+        {
+          "name": "test_202609.csv.gz.part001",
+          "bytes": 29107789,
+          "sha256": "01388b436649586f9c18c9d8faecff74892349b38dabd41e51b924d27d09ca94"
+        }
+      ]
+    }
+  ]
+}
